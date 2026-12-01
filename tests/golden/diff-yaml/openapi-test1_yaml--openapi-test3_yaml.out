@@ -126,7 +126,7 @@ paths:
                                         to: Tufin
                                     headers:
                                         modified:
-                                            x-ratelimit-limit:
+                                            X-RateLimit-Limit:
                                                 extensions:
                                                     added:
                                                         - x-test
@@ -334,7 +334,7 @@ endpoints:
                             to: Tufin
                         headers:
                             modified:
-                                x-ratelimit-limit:
+                                X-RateLimit-Limit:
                                     extensions:
                                         added:
                                             - x-test

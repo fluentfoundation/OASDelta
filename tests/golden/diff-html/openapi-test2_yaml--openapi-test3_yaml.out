@@ -16,7 +16,7 @@ POST /subscribe</p>
 </ul>
 </li>
 <li>OperationID changed from '' to 'GetSecurityScore'</li>
-<li>New header param: x-auth-name</li>
+<li>New header param: X-Auth-Name</li>
 <li>Deleted query param: filter</li>
 <li>Modified path param: domain
 <ul>

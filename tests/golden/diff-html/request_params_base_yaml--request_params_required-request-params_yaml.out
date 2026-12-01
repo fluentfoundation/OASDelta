@@ -6,7 +6,7 @@
 <hr>
 <p>GET /api/test1</p>
 <ul>
-<li>New header param: x-newrequestheaderparam</li>
+<li>New header param: X-NewRequestHeaderParam</li>
 </ul>
 <p>GET /api/test2</p>
 <ul>

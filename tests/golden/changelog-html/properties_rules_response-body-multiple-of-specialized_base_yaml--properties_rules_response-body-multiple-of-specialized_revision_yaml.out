@@ -148,7 +148,7 @@
         
         <li class="change">
         
-        the optional response header `x-added` removed for the status `200`
+        the optional response header `X-Added` removed for the status `200`
         </li>
         
     </ul>

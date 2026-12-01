@@ -7,7 +7,7 @@
 ### Modified Endpoints: 1
 -------------------------
 GET /books/{bookId}
-- Modified header param: bookid
+- Modified header param: bookId
   - Schema changed
     - Properties changed
       - Modified property: name

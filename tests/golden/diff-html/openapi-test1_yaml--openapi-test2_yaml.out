@@ -18,8 +18,8 @@ POST /subscribe</p>
 </li>
 <li>Tags changed from 'security' to ''</li>
 <li>OperationID changed from 'GetSecurityScores' to ''</li>
+<li>Deleted header param: X-Auth-Name</li>
 <li>Deleted header param: user</li>
-<li>Deleted header param: x-auth-name</li>
 <li>Deleted cookie param: test</li>
 <li>Modified path param: domain
 <ul>

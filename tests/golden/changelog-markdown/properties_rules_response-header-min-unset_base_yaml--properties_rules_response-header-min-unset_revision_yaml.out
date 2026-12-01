@@ -4,13 +4,9 @@
 ## API Changes
 
 ### PATCH /items/{id}.json
-- :warning: the `ünïcode` response header's min was unset from `-8.00` for the status `204`
+- :warning: the `Ünïcode` response header's min was unset from `-8.00` for the status `204`
 
 
-
-
-## Info
--  a breaking change was detected but the version is still `1.0.0`
 
 
 

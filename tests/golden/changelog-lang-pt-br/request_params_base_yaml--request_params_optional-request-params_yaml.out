@@ -1,7 +1,22 @@
-3 alterações: 0 error, 0 warning, 3 info
+6 alterações: 0 error, 3 warning, 3 info
+warning	[request-parameter-removed] em ./request_params/base.yaml
+	em API GET /api/test1
+		parâmetro de requisição do tipo `query` e nome `baseQueryParam` removido
+		Este é um aviso porque alguns aplicativos podem retornar um erro ao receber um parâmetro que não esperam. Recomenda-se depreciar o parâmetro primeiro.
+
+warning	[request-parameter-removed] em ./request_params/base.yaml
+	em API POST /api/test1
+		parâmetro de requisição do tipo `query` e nome `baseQueryParam` removido
+		Este é um aviso porque alguns aplicativos podem retornar um erro ao receber um parâmetro que não esperam. Recomenda-se depreciar o parâmetro primeiro.
+
+warning	[request-parameter-removed] em ./request_params/base.yaml
+	em API GET /api/test2
+		parâmetro de requisição do tipo `query` e nome `baseNotRequiredQueryParam` removido
+		Este é um aviso porque alguns aplicativos podem retornar um erro ao receber um parâmetro que não esperam. Recomenda-se depreciar o parâmetro primeiro.
+
 info	[new-optional-request-parameter] em ./request_params/optional-request-params.yaml
 	em API GET /api/test1
-		adicionado o novo parâmetro de requisição opcional `header` `x-newrequestheaderparam`
+		adicionado o novo parâmetro de requisição opcional `header` `X-NewRequestHeaderParam`
 
 info	[new-optional-request-parameter] em ./request_params/optional-request-params.yaml
 	em API GET /api/test2

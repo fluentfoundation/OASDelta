@@ -40,7 +40,7 @@
     endColumn: 23
   fingerprint: f47dbfb90631
 - id: new-required-request-default-parameter-to-existing-path
-  text: added the new required `header` request parameter `if-none-match` to all path's operations
+  text: added the new required `header` request parameter `If-None-Match` to all path's operations
   level: 3
   operation: GET
   operationId: getTest
@@ -52,12 +52,7 @@
     column: 9
     endLine: 72
     endColumn: 23
-  fingerprint: ec75dc6f91b0
-- id: api-version-not-bumped
-  text: a breaking change was detected but the version is still `1.0.0`
-  level: 1
-  section: info
-  fingerprint: d3f96cd643c1
+  fingerprint: 3f15021d2426
 - id: new-optional-request-default-parameter-to-existing-path
   text: added the new optional `query` request parameter `optionalQueryParam` to all path's operations
   level: 1
@@ -73,7 +68,7 @@
     endColumn: 23
   fingerprint: 4da299bfdf29
 - id: new-optional-request-parameter
-  text: added the new optional `header` request parameter `x-newrequestheaderparam`
+  text: added the new optional `header` request parameter `X-NewRequestHeaderParam`
   level: 1
   operation: GET
   operationId: getTest
@@ -85,7 +80,7 @@
     column: 11
     endLine: 30
     endColumn: 25
-  fingerprint: 365b07b5a4bb
+  fingerprint: 7b1776b17e0b
 - id: new-optional-request-default-parameter-to-existing-path
   text: added the new optional `query` request parameter `optionalQueryParam` to all path's operations
   level: 1
@@ -100,7 +95,7 @@
     endColumn: 23
   fingerprint: ef79a6912de3
 - id: new-optional-request-default-parameter-to-existing-path
-  text: added the new optional `header` request parameter `optionalheaderparam` to all path's operations
+  text: added the new optional `header` request parameter `optionalHeaderParam` to all path's operations
   level: 1
   operation: GET
   operationId: getTest
@@ -112,7 +107,7 @@
     column: 9
     endLine: 55
     endColumn: 23
-  fingerprint: 997389809de4
+  fingerprint: 1d78fe56571f
 - id: new-optional-request-parameter
   text: added the new optional `query` request parameter `newQueryParam`
   level: 1

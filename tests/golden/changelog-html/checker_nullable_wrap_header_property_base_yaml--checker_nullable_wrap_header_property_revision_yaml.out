@@ -131,22 +131,22 @@
         
         <li class="change">
         
-        the `header` request parameter `x-owner` became nullable
+        the `header` request parameter `X-Owner` became nullable
         </li>
         
         <li class="change">
         
-        the `header` request parameter `x-status` became nullable
+        the `header` request parameter `X-Status` became nullable
         </li>
         
         <li class="change">
         
-        the `owner` property of the `header` request parameter `x-meta` became nullable
+        the `owner` property of the `header` request parameter `X-Meta` became nullable
         </li>
         
         <li class="change">
         
-        the `status` property of the `header` request parameter `x-meta` became nullable
+        the `status` property of the `header` request parameter `X-Meta` became nullable
         </li>
         
     </ul>

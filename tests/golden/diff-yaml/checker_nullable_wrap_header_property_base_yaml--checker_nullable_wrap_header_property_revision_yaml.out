@@ -7,7 +7,7 @@ paths:
                         parameters:
                             modified:
                                 header:
-                                    x-meta:
+                                    X-Meta:
                                         schema:
                                             properties:
                                                 modified:
@@ -51,7 +51,7 @@ paths:
                                                                 - "null"
                                                         nullableWrapping:
                                                             nullabilityAdded: true
-                                    x-owner:
+                                    X-Owner:
                                         schema:
                                             oneOf:
                                                 added:
@@ -74,7 +74,7 @@ paths:
                                                 originalPreserved: true
                                             nullableWrapping:
                                                 nullabilityAdded: true
-                                    x-status:
+                                    X-Status:
                                         schema:
                                             oneOf:
                                                 added:
@@ -100,7 +100,7 @@ endpoints:
         :   parameters:
                 modified:
                     header:
-                        x-meta:
+                        X-Meta:
                             schema:
                                 properties:
                                     modified:
@@ -144,7 +144,7 @@ endpoints:
                                                     - "null"
                                             nullableWrapping:
                                                 nullabilityAdded: true
-                        x-owner:
+                        X-Owner:
                             schema:
                                 oneOf:
                                     added:
@@ -167,7 +167,7 @@ endpoints:
                                     originalPreserved: true
                                 nullableWrapping:
                                     nullabilityAdded: true
-                        x-status:
+                        X-Status:
                             schema:
                                 oneOf:
                                     added:

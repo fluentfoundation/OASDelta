@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite package="com.oasdiff" time="0" tests="3" errors="0" failures="3" name="OASDiff">
+  <testsuite package="com.oasdiff" time="0" tests="6" errors="0" failures="6" name="OASDiff">
+    <testcase name="request-parameter-removed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">deleted the `query` request parameter `baseQueryParam`</failure>
+    </testcase>
+    <testcase name="request-parameter-removed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">deleted the `query` request parameter `baseQueryParam`</failure>
+    </testcase>
+    <testcase name="request-parameter-removed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">deleted the `query` request parameter `baseNotRequiredQueryParam`</failure>
+    </testcase>
     <testcase name="new-optional-request-parameter" classname="OASDiff" time="0">
-      <failure message="Breaking change detected">added the new optional `header` request parameter `x-newrequestheaderparam`</failure>
+      <failure message="Breaking change detected">added the new optional `header` request parameter `X-NewRequestHeaderParam`</failure>
     </testcase>
     <testcase name="new-optional-request-parameter" classname="OASDiff" time="0">
       <failure message="Breaking change detected">added the new optional `query` request parameter `newQueryParam`</failure>

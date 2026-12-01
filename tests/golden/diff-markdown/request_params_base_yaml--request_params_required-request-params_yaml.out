@@ -7,7 +7,7 @@
 ### Modified Endpoints: 3
 -------------------------
 GET /api/test1
-- New header param: x-newrequestheaderparam
+- New header param: X-NewRequestHeaderParam
 
 GET /api/test2
 - New query param: newQueryParam

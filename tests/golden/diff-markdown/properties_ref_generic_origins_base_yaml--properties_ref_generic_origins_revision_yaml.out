@@ -22,7 +22,7 @@ GET /b
 - Responses changed
   - Modified response: 200
     - Headers changed
-      - Modified header: x-rate
+      - Modified header: X-Rate
         - Schema changed
           - Type changed from 'integer' to 'number'
 

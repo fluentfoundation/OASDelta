@@ -1,4 +1,7 @@
-::notice title=new-optional-request-parameter,file=./request_params/optional-request-params.yaml,line=10,col=11::in API GET /api/test1 added the new optional `header` request parameter `x-newrequestheaderparam`
+::warning title=request-parameter-removed,file=./request_params/base.yaml::in API GET /api/test1 deleted the `query` request parameter `baseQueryParam`
+::warning title=request-parameter-removed,file=./request_params/base.yaml::in API POST /api/test1 deleted the `query` request parameter `baseQueryParam`
+::warning title=request-parameter-removed,file=./request_params/base.yaml::in API GET /api/test2 deleted the `query` request parameter `baseNotRequiredQueryParam`
+::notice title=new-optional-request-parameter,file=./request_params/optional-request-params.yaml,line=10,col=11::in API GET /api/test1 added the new optional `header` request parameter `X-NewRequestHeaderParam`
 ::notice title=new-optional-request-parameter,file=./request_params/optional-request-params.yaml,line=27,col=11::in API GET /api/test2 added the new optional `query` request parameter `newQueryParam`
 ::notice title=new-optional-request-parameter,file=./request_params/optional-request-params.yaml,line=40,col=11::in API GET /api/test3 added the new optional `cookie` request parameter `csrf-token`
 

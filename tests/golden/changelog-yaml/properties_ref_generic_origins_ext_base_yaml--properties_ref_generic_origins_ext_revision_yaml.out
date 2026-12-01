@@ -1,5 +1,5 @@
 - id: response-header-type-generalized
-  text: the `x-rate` response header's `type` was widened from `integer` to `number` for the status `200`
+  text: the `X-Rate` response header's `type` was widened from `integer` to `number` for the status `200`
   level: 3
   operation: GET
   path: /b
@@ -16,12 +16,7 @@
     column: 13
     endLine: 42
     endColumn: 28
-  fingerprint: e081d3995cb5
-- id: api-version-not-bumped
-  text: a breaking change was detected but the version is still `1.0.0`
-  level: 1
-  section: info
-  fingerprint: d3f96cd643c1
+  fingerprint: 221eff8d5af3
 - id: request-parameter-type-generalized
   text: for the `query` request parameter `q`, the `type` was widened from `integer` to `number`
   level: 1

@@ -1,2 +1,17 @@
-No breaking changes to report, but the specs are different.
-Run 'oasdiff diff' to see structural differences.
+3 changes: 0 error, 3 warning, 0 info
+warning	[request-parameter-removed] at ./request_params/base.yaml
+	in API GET /api/test1
+		deleted the `query` request parameter `baseQueryParam`
+		This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+
+warning	[request-parameter-removed] at ./request_params/base.yaml
+	in API POST /api/test1
+		deleted the `query` request parameter `baseQueryParam`
+		This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+
+warning	[request-parameter-removed] at ./request_params/base.yaml
+	in API GET /api/test2
+		deleted the `query` request parameter `baseNotRequiredQueryParam`
+		This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+
+

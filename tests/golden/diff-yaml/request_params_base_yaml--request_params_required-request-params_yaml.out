@@ -7,7 +7,7 @@ paths:
                         parameters:
                             added:
                                 header:
-                                    - x-newrequestheaderparam
+                                    - X-NewRequestHeaderParam
             parameters:
                 added:
                     query:
@@ -24,7 +24,7 @@ paths:
             parameters:
                 added:
                     header:
-                        - optionalheaderparam
+                        - optionalHeaderParam
                     query:
                         - id
         /api/test3:
@@ -38,7 +38,7 @@ paths:
             parameters:
                 added:
                     header:
-                        - if-none-match
+                        - If-None-Match
         /api/test4:
             parameters:
                 added:
@@ -54,7 +54,7 @@ endpoints:
         :   parameters:
                 added:
                     header:
-                        - x-newrequestheaderparam
+                        - X-NewRequestHeaderParam
         ?   method: GET
             path: /api/test2
         :   parameters:

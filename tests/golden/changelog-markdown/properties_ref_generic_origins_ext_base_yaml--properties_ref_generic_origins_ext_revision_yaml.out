@@ -9,13 +9,9 @@
 
 
 ### GET /b
-- :warning: the `x-rate` response header's `type` was widened from `integer` to `number` for the status `200`
+- :warning: the `X-Rate` response header's `type` was widened from `integer` to `number` for the status `200`
 
 
-
-
-## Info
--  a breaking change was detected but the version is still `1.0.0`
 
 
 

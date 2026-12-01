@@ -1,5 +1,49 @@
+- id: request-parameter-removed
+  text: deleted the `query` request parameter `baseQueryParam`
+  comment: This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+  level: 2
+  operation: GET
+  operationId: getTest
+  path: /api/test1
+  section: paths
+  baseSource:
+    file: ./request_params/base.yaml
+    line: 8
+    column: 9
+    endLine: 12
+    endColumn: 23
+  fingerprint: db0622cafb5e
+- id: request-parameter-removed
+  text: deleted the `query` request parameter `baseQueryParam`
+  comment: This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+  level: 2
+  operation: POST
+  path: /api/test1
+  section: paths
+  baseSource:
+    file: ./request_params/base.yaml
+    line: 8
+    column: 9
+    endLine: 12
+    endColumn: 23
+  fingerprint: bd0b3a4b4812
+- id: request-parameter-removed
+  text: deleted the `query` request parameter `baseNotRequiredQueryParam`
+  comment: This is a warning because some clients may return an error when receiving an unexpected parameter. It is recommended to deprecate the parameter first.
+  level: 2
+  operation: GET
+  operationId: getTest
+  path: /api/test2
+  section: paths
+  baseSource:
+    file: ./request_params/base.yaml
+    line: 25
+    column: 9
+    endLine: 29
+    endColumn: 23
+  fingerprint: f0cdad5b646a
 - id: new-optional-request-parameter
-  text: added the new optional `header` request parameter `x-newrequestheaderparam`
+  text: added the new optional `header` request parameter `X-NewRequestHeaderParam`
   level: 1
   operation: GET
   operationId: getTest
@@ -11,7 +55,7 @@
     column: 11
     endLine: 14
     endColumn: 25
-  fingerprint: 365b07b5a4bb
+  fingerprint: 7b1776b17e0b
 - id: new-optional-request-parameter
   text: added the new optional `query` request parameter `newQueryParam`
   level: 1

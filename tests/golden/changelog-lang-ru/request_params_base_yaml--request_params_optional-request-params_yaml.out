@@ -1,7 +1,22 @@
-3 изменений: 0 error, 0 warning, 3 info
+6 изменений: 0 error, 3 warning, 3 info
+warning	[request-parameter-removed] в ./request_params/base.yaml
+	в API GET /api/test1
+		удалён `query` параметр запроса `baseQueryParam`
+		Это предупреждение, поскольку некоторые приложения могут возвращать ошибку при получении неожиданного параметра. Рекомендуется сначала объявить параметр устаревшим.
+
+warning	[request-parameter-removed] в ./request_params/base.yaml
+	в API POST /api/test1
+		удалён `query` параметр запроса `baseQueryParam`
+		Это предупреждение, поскольку некоторые приложения могут возвращать ошибку при получении неожиданного параметра. Рекомендуется сначала объявить параметр устаревшим.
+
+warning	[request-parameter-removed] в ./request_params/base.yaml
+	в API GET /api/test2
+		удалён `query` параметр запроса `baseNotRequiredQueryParam`
+		Это предупреждение, поскольку некоторые приложения могут возвращать ошибку при получении неожиданного параметра. Рекомендуется сначала объявить параметр устаревшим.
+
 info	[new-optional-request-parameter] в ./request_params/optional-request-params.yaml
 	в API GET /api/test1
-		добавлен новый необязательный `header` параметр зароса `x-newrequestheaderparam`
+		добавлен новый необязательный `header` параметр зароса `X-NewRequestHeaderParam`
 
 info	[new-optional-request-parameter] в ./request_params/optional-request-params.yaml
 	в API GET /api/test2

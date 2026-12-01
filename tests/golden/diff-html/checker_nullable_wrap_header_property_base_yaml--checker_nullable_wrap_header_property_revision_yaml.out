@@ -6,7 +6,7 @@
 <hr>
 <p>GET /test</p>
 <ul>
-<li>Modified header param: x-meta
+<li>Modified header param: X-Meta
 <ul>
 <li>Schema changed
 <ul>
@@ -49,7 +49,7 @@
 </li>
 </ul>
 </li>
-<li>Modified header param: x-owner
+<li>Modified header param: X-Owner
 <ul>
 <li>Schema changed
 <ul>
@@ -73,7 +73,7 @@
 </li>
 </ul>
 </li>
-<li>Modified header param: x-status
+<li>Modified header param: X-Status
 <ul>
 <li>Schema changed
 <ul>

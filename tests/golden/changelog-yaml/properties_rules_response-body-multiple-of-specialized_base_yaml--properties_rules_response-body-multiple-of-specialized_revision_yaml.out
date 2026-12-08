@@ -16,7 +16,7 @@
     column: 33
   fingerprint: 8e2bbc60dbb9
 - id: optional-response-header-removed
-  text: the optional response header `x-added` removed for the status `200`
+  text: the optional response header `X-Added` removed for the status `200`
   level: 1
   operation: PUT
   path: /ünïcode/ключ
@@ -27,5 +27,5 @@
     column: 25
     endLine: 410
     endColumn: 46
-  fingerprint: c1d7d1095550
+  fingerprint: 84b037314752
 

@@ -1,0 +1,26 @@
+<h3 id="new-endpoints-none">New Endpoints: None</h3>
+<hr>
+<h3 id="deleted-endpoints-none">Deleted Endpoints: None</h3>
+<hr>
+<h3 id="modified-endpoints-1">Modified Endpoints: 1</h3>
+<hr>
+<p>GET /test</p>
+<ul>
+<li>New header param: x-case</li>
+<li>Deleted header param: X-Case</li>
+<li>Responses changed
+<ul>
+<li>Modified response: 200
+<ul>
+<li>Headers changed
+<ul>
+<li>New header: x-ratelimit-limit</li>
+<li>Deleted header: X-RateLimit-Limit</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+

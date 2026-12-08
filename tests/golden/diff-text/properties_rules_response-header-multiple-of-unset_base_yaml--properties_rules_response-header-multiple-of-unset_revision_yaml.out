@@ -10,7 +10,7 @@ PATCH /items/{id}.json
 - Responses changed
   - Modified response: 201
     - Headers changed
-      - Modified header: ünïcode
+      - Modified header: Ünïcode
         - Schema changed
           - MultipleOf changed from 7 to null
 

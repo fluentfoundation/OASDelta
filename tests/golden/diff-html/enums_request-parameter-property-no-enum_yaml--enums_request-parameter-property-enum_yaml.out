@@ -6,7 +6,7 @@
 <hr>
 <p>GET /books/{bookId}</p>
 <ul>
-<li>Modified header param: bookid
+<li>Modified header param: bookId
 <ul>
 <li>Schema changed
 <ul>

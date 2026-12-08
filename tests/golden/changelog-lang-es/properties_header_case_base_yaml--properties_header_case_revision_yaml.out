@@ -1,14 +1,19 @@
-3 cambios: 2 error, 0 warning, 1 info
-error	[request-parameter-type-changed] en ./properties/header_case_revision.yaml
-	en API GET /pets
-		para el parámetro `header` de solicitud `x-id`, el `type` fue cambiado de `string` a `integer`
-
+4 cambios: 1 error, 1 warning, 2 info
 error	[response-header-type-changed] en ./properties/header_case_revision.yaml
 	en API GET /pets
-		el `ꟓ-rate` del encabezado de respuesta `type` fue cambiado de `integer` a `string` para el estado `200`
+		el `꟒-Rate` del encabezado de respuesta `type` fue cambiado de `integer` a `string` para el estado `200`
 
-info	[request-parameter-became-optional] en ./properties/header_case_revision.yaml
+warning	[request-parameter-removed] en ./properties/header_case_base.yaml
 	en API GET /pets
-		el parámetro `header` de solicitud `ꟓ-trace` se volvió opcional
+		eliminado el parámetro `header` de solicitud `X-İD`
+		Esto es una advertencia porque algunas aplicaciones pueden devolver un error al recibir un parámetro que no esperan. Se recomienda deprecar el parámetro primero.
+
+info	[new-optional-request-parameter] en ./properties/header_case_revision.yaml
+	en API GET /pets
+		agregado el nuevo parámetro `header` de solicitud opcional `x-id`
+
+info	[request-parameter-became-optional] en ./properties/header_case_base.yaml
+	en API GET /pets
+		el parámetro `header` de solicitud `꟒-Trace` se volvió opcional
 
 

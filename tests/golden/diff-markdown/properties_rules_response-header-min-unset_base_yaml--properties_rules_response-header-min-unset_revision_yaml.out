@@ -10,7 +10,7 @@ PATCH /items/{id}.json
 - Responses changed
   - Modified response: 204
     - Headers changed
-      - Modified header: ünïcode
+      - Modified header: Ünïcode
         - Schema changed
           - Min changed from -8 to null
 

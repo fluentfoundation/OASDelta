@@ -131,12 +131,12 @@
         
         <li class="change">
         
-        the `x-inline` response header&#39;s maxLength was set to `10` for the status `200`
+        the `X-Inline` response header&#39;s maxLength was set to `10` for the status `200`
         </li>
         
         <li class="change">
         
-        the `x-shared` response header&#39;s minLength was set to `2` for the status `200`
+        the `X-Shared` response header&#39;s minLength was set to `2` for the status `200`
         </li>
         
     </ul>

@@ -1,4 +1,8 @@
-1 cambios: 0 error, 0 warning, 1 info
+2 cambios: 0 error, 0 warning, 2 info
+info	[new-optional-request-parameter-property] en ./properties/rules/request-body-max-properties-increased_revision.yaml
+	en API PUT /store/order
+		agregada la nueva propiedad opcional `[bracket]` al parámetro de solicitud `header` `id`
+
 info	[request-body-max-properties-increased] en ./properties/rules/request-body-max-properties-increased_revision.yaml
 	en API PUT /store/order
 		el número máximo de propiedades del cuerpo de solicitud fue aumentado de `11` a `13`

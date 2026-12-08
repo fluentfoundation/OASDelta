@@ -4,10 +4,16 @@
 ## API Changes
 
 ### GET /api/test1
--  added the new optional `header` request parameter `x-newrequestheaderparam`
+- :warning: deleted the `query` request parameter `baseQueryParam`
+-  added the new optional `header` request parameter `X-NewRequestHeaderParam`
+
+
+### POST /api/test1
+- :warning: deleted the `query` request parameter `baseQueryParam`
 
 
 ### GET /api/test2
+- :warning: deleted the `query` request parameter `baseNotRequiredQueryParam`
 -  added the new optional `query` request parameter `newQueryParam`
 
 

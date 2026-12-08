@@ -1,2 +1,3 @@
+::notice title=new-optional-request-parameter-property,file=./properties/rules/request-body-max-properties-increased_revision.yaml,line=147,col=19::in API PUT /store/order added the new optional property `[bracket]` to the `header` request parameter `id`
 ::notice title=request-body-max-properties-increased,file=./properties/rules/request-body-max-properties-increased_revision.yaml,line=164,col=29::in API PUT /store/order the request's body maxProperties was increased from `11` to `13`
 

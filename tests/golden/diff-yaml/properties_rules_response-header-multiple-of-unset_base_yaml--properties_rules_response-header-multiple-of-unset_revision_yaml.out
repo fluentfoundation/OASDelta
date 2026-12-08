@@ -9,7 +9,7 @@ paths:
                                 "201":
                                     headers:
                                         modified:
-                                            ünïcode:
+                                            Ünïcode:
                                                 schema:
                                                     multipleOf:
                                                         from: 7
@@ -23,7 +23,7 @@ endpoints:
                     "201":
                         headers:
                             modified:
-                                ünïcode:
+                                Ünïcode:
                                     schema:
                                         multipleOf:
                                             from: 7

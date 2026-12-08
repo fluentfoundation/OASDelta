@@ -4,10 +4,10 @@
 ## API Changes
 
 ### GET /test
--  the `header` request parameter `x-owner` became nullable
--  the `header` request parameter `x-status` became nullable
--  the `owner` property of the `header` request parameter `x-meta` became nullable
--  the `status` property of the `header` request parameter `x-meta` became nullable
+-  the `header` request parameter `X-Owner` became nullable
+-  the `header` request parameter `X-Status` became nullable
+-  the `owner` property of the `header` request parameter `X-Meta` became nullable
+-  the `status` property of the `header` request parameter `X-Meta` became nullable
 
 
 

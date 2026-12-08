@@ -32,7 +32,7 @@ paths:
                         parameters:
                             added:
                                 header:
-                                    - x-auth-name
+                                    - X-Auth-Name
                             deleted:
                                 query:
                                     - filter
@@ -137,7 +137,7 @@ endpoints:
             parameters:
                 added:
                     header:
-                        - x-auth-name
+                        - X-Auth-Name
                 deleted:
                     query:
                         - filter

@@ -9,7 +9,7 @@ paths:
                                 "200":
                                     headers:
                                         modified:
-                                            "0x1f":
+                                            "0x1F":
                                                 schema:
                                                     type:
                                                         added:
@@ -25,7 +25,7 @@ endpoints:
                     "200":
                         headers:
                             modified:
-                                "0x1f":
+                                "0x1F":
                                     schema:
                                         type:
                                             added:

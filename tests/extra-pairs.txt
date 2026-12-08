@@ -112,6 +112,7 @@
 ./checker/sub_schema_added_property_revision.yaml ./checker/sub_schema_added_property_base.yaml
 ./checker/additional_properties_traversal_revision.yaml ./checker/additional_properties_traversal_base.yaml
 ./checker/api_security_anonymous_alpha_global_api_key.yaml ./checker/api_security_anonymous_alpha_global_anonymous.yaml
+./header-case/base.yaml ./header-case/revision.yaml
 ./item-schema/base.yaml ./item-schema/revision.yaml
 ./list-of-types/single-to-list-base.yaml ./list-of-types/single-to-list-revision.yaml
 ./list-of-types/list-to-single-base.yaml ./list-of-types/list-to-single-revision.yaml
@@ -128,5 +129,3 @@
 ./list-of-types/param-test-revision.yaml ./list-of-types/param-test-base.yaml
 ./list-of-types/param-property-revision.yaml ./list-of-types/param-property-base.yaml
 ./oas32/base.yaml ./oas32/revision.yaml
-./properties/empty_subschema_a.json ./properties/empty_subschema_b.yaml
-./properties/empty_subschema_b.yaml ./properties/empty_subschema_a.json

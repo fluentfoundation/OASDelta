@@ -118,7 +118,29 @@
     
 
     
-    <p>No changes to report, but the specs are different</p>
+    
+    <div class="section-title">API Changes</div>
+    
+    <div class="endpoint">
+        <div class="endpoint-header">
+            <span class="path">POST /api/v1.0/groups</span>
+            <div class="change-type">Updated</div>
+        </div>
+        
+    <ul class="endpoint-changes">
+        
+        <li class="change">
+        
+        for the `query` request parameter `category`, the maxItems was increased from `10` to `20`
+        </li>
+        
+    </ul>
+    
+    </div>
+    
+    
+
+    
     
 </body>
 

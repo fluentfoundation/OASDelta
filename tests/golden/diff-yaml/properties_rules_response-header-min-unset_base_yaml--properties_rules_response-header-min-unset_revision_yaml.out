@@ -9,7 +9,7 @@ paths:
                                 "204":
                                     headers:
                                         modified:
-                                            ünïcode:
+                                            Ünïcode:
                                                 schema:
                                                     min:
                                                         from: -8
@@ -23,7 +23,7 @@ endpoints:
                     "204":
                         headers:
                             modified:
-                                ünïcode:
+                                Ünïcode:
                                     schema:
                                         min:
                                             from: -8

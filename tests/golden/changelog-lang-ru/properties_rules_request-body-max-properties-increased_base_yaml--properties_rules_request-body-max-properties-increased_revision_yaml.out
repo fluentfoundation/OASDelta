@@ -1,4 +1,8 @@
-1 изменений: 0 error, 0 warning, 1 info
+2 изменений: 0 error, 0 warning, 2 info
+info	[new-optional-request-parameter-property] в ./properties/rules/request-body-max-properties-increased_revision.yaml
+	в API PUT /store/order
+		добавлено новое необязательное свойство `[bracket]` параметра запроса `header` `id`
+
 info	[request-body-max-properties-increased] в ./properties/rules/request-body-max-properties-increased_revision.yaml
 	в API PUT /store/order
 		значение maxProperties у тела запроса увеличено с `11` до `13`

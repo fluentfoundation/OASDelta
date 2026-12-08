@@ -9,7 +9,7 @@ paths:
                         parameters:
                             added:
                                 header:
-                                    - x-newrequestheaderparam
+                                    - X-NewRequestHeaderParam
             parameters:
                 deleted:
                     query:
@@ -41,7 +41,7 @@ endpoints:
         :   parameters:
                 added:
                     header:
-                        - x-newrequestheaderparam
+                        - X-NewRequestHeaderParam
         ?   method: GET
             path: /api/test2
         :   parameters:

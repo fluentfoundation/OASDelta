@@ -138,6 +138,23 @@
     
     </div>
     
+    <div class="endpoint">
+        <div class="endpoint-header">
+            <span class="path">POST /search</span>
+            <div class="change-type">Updated</div>
+        </div>
+        
+    <ul class="endpoint-changes">
+        
+        <li class="change">
+        
+        added the new optional property `ключ` to the `cookie` request parameter `kind`
+        </li>
+        
+    </ul>
+    
+    </div>
+    
     
 
     

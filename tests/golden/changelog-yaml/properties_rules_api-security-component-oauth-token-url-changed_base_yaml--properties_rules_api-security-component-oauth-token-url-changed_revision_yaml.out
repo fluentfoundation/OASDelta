@@ -46,4 +46,18 @@
     line: 79
     column: 21
   fingerprint: cf56251c052d
+- id: new-optional-request-parameter-property
+  text: added the new optional property `ключ` to the `cookie` request parameter `kind`
+  level: 1
+  operation: POST
+  operationId: post_search
+  path: /search
+  section: paths
+  revisionSource:
+    file: ./properties/rules/api-security-component-oauth-token-url-changed_revision.yaml
+    line: 99
+    column: 19
+    endLine: 109
+    endColumn: 32
+  fingerprint: eef29f5a27ef
 

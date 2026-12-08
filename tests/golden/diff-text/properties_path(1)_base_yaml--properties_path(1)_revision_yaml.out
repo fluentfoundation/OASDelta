@@ -53,7 +53,7 @@ GET /api/{domain}/{project}/install-command
       - New extension: x-test
     - Description changed from 'Tufin1' to 'Tufin'
     - Headers changed
-      - Modified header: x-ratelimit-limit
+      - Modified header: X-RateLimit-Limit
         - Extensions changed
           - New extension: x-test
         - Description changed from 'Request limit per hour.' to 'Request limit per min.'

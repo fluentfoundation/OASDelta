@@ -13,6 +13,6 @@ error	[new-required-request-default-parameter-to-existing-path] at ./request_par
 
 error	[new-required-request-default-parameter-to-existing-path] at ./request_params/required-request-params.yaml
 	in API GET /api/test3
-		added the new required `header` request parameter `if-none-match` to all path's operations
+		added the new required `header` request parameter `If-None-Match` to all path's operations
 
 

@@ -4,8 +4,8 @@
 ## API Changes
 
 ### GET /pets
--  the `x-inline` response header's maxLength was set to `10` for the status `200`
--  the `x-shared` response header's minLength was set to `2` for the status `200`
+-  the `X-Inline` response header's maxLength was set to `10` for the status `200`
+-  the `X-Shared` response header's minLength was set to `2` for the status `200`
 
 
 

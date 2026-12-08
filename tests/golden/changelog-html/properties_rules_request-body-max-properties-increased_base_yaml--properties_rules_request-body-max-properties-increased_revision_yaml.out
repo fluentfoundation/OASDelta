@@ -131,6 +131,11 @@
         
         <li class="change">
         
+        added the new optional property `[bracket]` to the `header` request parameter `id`
+        </li>
+        
+        <li class="change">
+        
         the request&#39;s body maxProperties was increased from `11` to `13`
         </li>
         

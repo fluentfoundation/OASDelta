@@ -7,6 +7,10 @@
 -  for the `cookie` request parameter `id`, the `type` was widened from `array<integer/int64>` to `any`
 
 
+### POST /search
+-  added the new optional property `ключ` to the `cookie` request parameter `kind`
+
+
 
 
 ## Components

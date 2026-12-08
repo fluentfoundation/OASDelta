@@ -12,7 +12,7 @@
 <ul>
 <li>Headers changed
 <ul>
-<li>Modified header: x-inline
+<li>Modified header: X-Inline
 <ul>
 <li>Schema changed
 <ul>
@@ -21,7 +21,7 @@
 </li>
 </ul>
 </li>
-<li>Modified header: x-referenced
+<li>Modified header: X-Referenced
 <ul>
 <li>Schema changed
 <ul>
@@ -30,7 +30,7 @@
 </li>
 </ul>
 </li>
-<li>Modified header: x-shared
+<li>Modified header: X-Shared
 <ul>
 <li>Schema changed
 <ul>

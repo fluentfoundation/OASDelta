@@ -131,7 +131,7 @@
         
         <li class="change">
         
-        the `0x1f` response header&#39;s `type` changed from `string` to `object` for the status `200` (backward compatible)
+        the `0x1F` response header&#39;s `type` changed from `string` to `object` for the status `200` (backward compatible)
         </li>
         
     </ul>

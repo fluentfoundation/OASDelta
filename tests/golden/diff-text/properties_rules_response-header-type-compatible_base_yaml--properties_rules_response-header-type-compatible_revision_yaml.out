@@ -10,7 +10,7 @@ PATCH /ünïcode/ключ
 - Responses changed
   - Modified response: 200
     - Headers changed
-      - Modified header: 0x1f
+      - Modified header: 0x1F
         - Schema changed
           - Type changed from 'string' to 'object'
 

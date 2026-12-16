@@ -1,5 +1,5 @@
 - id: response-header-type-compatible
-  text: the `0x1f` response header's `type` changed from `string` to `object` for the status `200` (backward compatible)
+  text: the `0x1F` response header's `type` changed from `string` to `object` for the status `200` (backward compatible)
   comment: This change is backward compatible because a header value is transmitted as text, so any type can be represented as a string on the wire and is not enforced there.
   level: 1
   operation: PATCH
@@ -18,5 +18,5 @@
     column: 25
     endLine: 67
     endColumn: 45
-  fingerprint: 24fbd7be7d4b
+  fingerprint: 9fcf958a577a
 

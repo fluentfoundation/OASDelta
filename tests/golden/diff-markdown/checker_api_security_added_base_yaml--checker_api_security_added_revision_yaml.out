@@ -8,6 +8,6 @@
 -------------------------
 POST /subscribe
 - Security changed
-  - New security requirements: petstore_auth: [read:pets, write:pets]
+  - New security requirements: petstore_auth[read:pets, write:pets]
 
 

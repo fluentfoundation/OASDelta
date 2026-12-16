@@ -18,6 +18,6 @@ PUT /ünïcode/ключ
 - Responses changed
   - Modified response: 200
     - Headers changed
-      - Deleted header: x-added
+      - Deleted header: X-Added
 
 

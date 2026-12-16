@@ -35,9 +35,15 @@
     line: 15
     column: 25
   fingerprint: 9dca081c534d
-- id: api-version-not-bumped
-  text: a breaking change was detected but the version is still `1.0.0`
-  level: 1
-  section: info
-  fingerprint: d3f96cd643c1
+- id: response-property-not-removed
+  text: 'removed ''not'' constraint from the `anyOf[subschema #3]/id` response property for the status `default` (media type: application/json; charset=utf-8)'
+  level: 3
+  operation: PATCH
+  path: /ünïcode/ключ
+  section: paths
+  baseSource:
+    file: ./properties/rules/response-property-max-length-increased_base.yaml
+    line: 20
+    column: 25
+  fingerprint: 7eff07242b0b
 

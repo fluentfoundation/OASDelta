@@ -1,3 +1,17 @@
+- id: new-optional-request-parameter-property
+  text: added the new optional property `[bracket]` to the `header` request parameter `id`
+  level: 1
+  operation: PUT
+  operationId: put_store_order
+  path: /store/order
+  section: paths
+  revisionSource:
+    file: ./properties/rules/request-body-max-properties-increased_revision.yaml
+    line: 147
+    column: 19
+    endLine: 154
+    endColumn: 34
+  fingerprint: 7f8102e27bb5
 - id: request-body-max-properties-increased
   text: the request's body maxProperties was increased from `11` to `13`
   level: 1

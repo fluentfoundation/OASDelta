@@ -42,7 +42,7 @@ paths:
                                 "200":
                                     headers:
                                         modified:
-                                            x-rate:
+                                            X-Rate:
                                                 schema:
                                                     type:
                                                         added:
@@ -89,7 +89,7 @@ endpoints:
                     "200":
                         headers:
                             modified:
-                                x-rate:
+                                X-Rate:
                                     schema:
                                         type:
                                             added:

@@ -5,59 +5,41 @@ paths:
                 modified:
                     GET:
                         parameters:
-                            modified:
+                            added:
                                 header:
-                                    x-id:
-                                        schema:
-                                            type:
-                                                added:
-                                                    - integer
-                                                deleted:
-                                                    - string
-                                    ꟓ-trace:
-                                        required:
-                                            from: true
-                                            to: false
+                                    - x-id
+                                    - ꟓ-trace
+                            deleted:
+                                header:
+                                    - X-İD
+                                    - ꟒-Trace
                         responses:
                             modified:
                                 "200":
                                     headers:
-                                        modified:
-                                            ꟓ-rate:
-                                                schema:
-                                                    type:
-                                                        added:
-                                                            - string
-                                                        deleted:
-                                                            - integer
+                                        added:
+                                            - ꟓ-rate
+                                        deleted:
+                                            - ꟒-Rate
 endpoints:
     modified:
         ?   method: GET
             path: /pets
         :   parameters:
-                modified:
+                added:
                     header:
-                        x-id:
-                            schema:
-                                type:
-                                    added:
-                                        - integer
-                                    deleted:
-                                        - string
-                        ꟓ-trace:
-                            required:
-                                from: true
-                                to: false
+                        - x-id
+                        - ꟓ-trace
+                deleted:
+                    header:
+                        - X-İD
+                        - ꟒-Trace
             responses:
                 modified:
                     "200":
                         headers:
-                            modified:
-                                ꟓ-rate:
-                                    schema:
-                                        type:
-                                            added:
-                                                - string
-                                            deleted:
-                                                - integer
+                            added:
+                                - ꟓ-rate
+                            deleted:
+                                - ꟒-Rate
 

@@ -20,7 +20,7 @@ paths:
                                 "200":
                                     headers:
                                         deleted:
-                                            - x-added
+                                            - X-Added
 endpoints:
     modified:
         ?   method: GET
@@ -42,5 +42,5 @@ endpoints:
                     "200":
                         headers:
                             deleted:
-                                - x-added
+                                - X-Added
 

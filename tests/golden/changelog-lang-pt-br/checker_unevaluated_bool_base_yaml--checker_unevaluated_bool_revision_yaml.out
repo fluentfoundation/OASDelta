@@ -1,2 +1,12 @@
-No changes to report, but the specs are different.
-Run 'oasdiff diff' to see structural differences.
+2 alterações: 0 error, 1 warning, 1 info
+warning	[request-body-unevaluated-properties-narrowed] em ./checker/unevaluated_bool_revision.yaml
+	em API POST /test
+		restringido 'unevaluatedProperties' do corpo da requisição de `true` para `false`
+		Isto comparou os ramos do `allOf` um a um, então outro ramo já pode descrever o que mudou aqui, deixando o esquema mesclado igual.
+
+info	[response-body-unevaluated-properties-narrowed] em ./checker/unevaluated_bool_revision.yaml
+	em API POST /test
+		restringido 'unevaluatedProperties' do corpo da resposta de `true` para `false` para o status `200`
+		Isto comparou os ramos do `allOf` um a um, então outro ramo já pode descrever o que mudou aqui, deixando o esquema mesclado igual.
+
+

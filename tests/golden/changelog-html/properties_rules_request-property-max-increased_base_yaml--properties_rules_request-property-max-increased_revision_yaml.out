@@ -134,6 +134,11 @@
         added the new optional `query` request parameter `pet` to all path&#39;s operations
         </li>
         
+        <li class="change">
+        
+        added the new optional property `&gt;` to the `cookie` request parameter `pet`
+        </li>
+        
     </ul>
     
     </div>
@@ -157,7 +162,7 @@
         
         <li class="change">
         
-        the `anyOf[subschema #1]/oneOf[subschema #3]/` request property&#39;s max was increased from `596.00` to `597.00`
+        the `anyOf[subschema #1]/oneOf[subschema #3]` request property&#39;s max was increased from `596.00` to `597.00`
         </li>
         
     </ul>

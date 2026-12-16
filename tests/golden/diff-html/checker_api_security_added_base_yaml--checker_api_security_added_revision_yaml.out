@@ -8,7 +8,7 @@
 <ul>
 <li>Security changed
 <ul>
-<li>New security requirements: petstore_auth: [read:pets, write:pets]</li>
+<li>New security requirements: petstore_auth[read:pets, write:pets]</li>
 </ul>
 </li>
 </ul>

@@ -39,7 +39,7 @@ paths:
                                     - test
                                 header:
                                     - user
-                                    - x-auth-name
+                                    - X-Auth-Name
                             modified:
                                 path:
                                     domain:
@@ -163,7 +163,7 @@ endpoints:
                         - test
                     header:
                         - user
-                        - x-auth-name
+                        - X-Auth-Name
                 modified:
                     path:
                         domain:

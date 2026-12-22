@@ -2,6 +2,6 @@ No endpoint changes, but there are some other changes
 Other Changes
 -------------
 Security Requirements changed
-- New security requirements: petstore_auth: [read:pets, write:pets]
+- New security requirements: petstore_auth[read:pets, write:pets]
 
 

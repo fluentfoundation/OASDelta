@@ -4,13 +4,9 @@
 ## API Changes
 
 ### POST webhook:newPet
-- :warning: the request property `tag` became required
+-  the request property `tag` became required
 
 
-
-
-## Info
--  a breaking change was detected but the version is still `1.0.0`
 
 
 

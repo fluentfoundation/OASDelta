@@ -10,8 +10,15 @@ GET /search
 - Modified header param: price
   - Schema changed
     - Property 'AllOf' changed
-      - Schemas added: subschema #1, subschema #2
-      - Schemas deleted: subschema #1, subschema #2, subschema #3
+      - Schemas deleted: subschema #3
+      - Modified schema: subschema #2
+        - Type changed from 'null, number' to 'integer'
+        - Max changed from 149 to null
+      - Modified schema: subschema #1
+        - Property 'AllOf' changed
+          - Schemas added: subschema #1, subschema #2, subschema #3
+        - Type changed from 'boolean' to ''
+        - Deleted enum values: [true false]
 
 POST /store/order
 - Request body changed

@@ -1,5 +1,5 @@
 - id: api-removed-without-deprecation
-  text: api removed without deprecation
+  text: API removed without deprecation
   level: 3
   operation: PUT
   path: /owners/{ownerId}/pets
@@ -9,7 +9,7 @@
     line: 41
     column: 9
     endLine: 73
-    endColumn: 21
+    endColumn: 25
   fingerprint: 5864ef6d5cc4
 - id: request-property-became-required
   text: the request property `items/Ünïcode/price` became required
@@ -110,17 +110,6 @@
     line: 14
     column: 21
   fingerprint: 7e92e887eacc
-- id: response-property-became-required
-  text: 'the response property `no/items/price` became required for the status `204` (media type: application/xml)'
-  level: 1
-  operation: POST
-  path: /pets/{petId}
-  section: paths
-  revisionSource:
-    file: ./properties/rules/response-write-only-property-became-required_revision.yaml
-    line: 17
-    column: 19
-  fingerprint: 26e56f82ec9e
 - id: response-property-type-changed
   text: 'the `no/items/price` response''s property `type` changed from `object` to `string` for status `204` (media type: application/xml)'
   comment: The property is write-only, so it never appears in responses and this change cannot invalidate one.
@@ -231,6 +220,17 @@
     endLine: 34
     endColumn: 28
   fingerprint: 0b23c7cde1d5
+- id: response-write-only-property-became-required
+  text: 'the response write-only property `no/items/price` became required for the status `204` (media type: application/xml)'
+  level: 1
+  operation: POST
+  path: /pets/{petId}
+  section: paths
+  revisionSource:
+    file: ./properties/rules/response-write-only-property-became-required_revision.yaml
+    line: 17
+    column: 19
+  fingerprint: 2d39e0bd1009
 - id: response-write-only-property-became-required
   text: 'the response write-only property `price` became required for the status `204` (media type: application/json; charset=utf-8)'
   level: 1

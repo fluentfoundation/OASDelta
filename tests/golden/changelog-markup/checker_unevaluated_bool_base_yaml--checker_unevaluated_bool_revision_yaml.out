@@ -1,5 +1,14 @@
 # API Changelog 1.0 vs. 1.0
 
-No changes to report, but the specs are different
+
+## API Changes
+
+### POST /test
+- :warning: narrowed 'unevaluatedProperties' of the request body from `true` to `false`
+-  narrowed 'unevaluatedProperties' of the response body from `true` to `false` for the status `200`
+
+
+
+
 
 

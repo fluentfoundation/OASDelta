@@ -123,6 +123,63 @@
     
     <div class="endpoint">
         <div class="endpoint-header">
+            <span class="path">GET /search</span>
+            <div class="change-type">Updated</div>
+        </div>
+        
+    <ul class="endpoint-changes">
+        
+        <li class="change">
+        
+        <div class="breaking tooltip" data-text="Breaking Change">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="breaking-icon" role="img" aria-label="Important With Circle Icon"><path fill="currentColor" fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14ZM7 4.5a1 1 0 0 1 2 0v4a1 1 0 0 1-2 0v-4Zm2 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd"></path></svg>
+        </div>
+        
+        the `allOf[subschema #2]` property of the `header` request parameter `price` became not nullable
+        </li>
+        
+        <li class="change">
+        
+        <div class="breaking tooltip" data-text="Breaking Change">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="breaking-icon" role="img" aria-label="Important With Circle Icon"><path fill="currentColor" fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14ZM7 4.5a1 1 0 0 1 2 0v4a1 1 0 0 1-2 0v-4Zm2 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd"></path></svg>
+        </div>
+        
+        removed the enum value `false` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+        </li>
+        
+        <li class="change">
+        
+        <div class="breaking tooltip" data-text="Breaking Change">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="breaking-icon" role="img" aria-label="Important With Circle Icon"><path fill="currentColor" fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14ZM7 4.5a1 1 0 0 1 2 0v4a1 1 0 0 1-2 0v-4Zm2 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd"></path></svg>
+        </div>
+        
+        removed the enum value `true` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+        </li>
+        
+        <li class="change">
+        
+        <div class="breaking tooltip" data-text="Breaking Change">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="breaking-icon" role="img" aria-label="Important With Circle Icon"><path fill="currentColor" fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14ZM7 4.5a1 1 0 0 1 2 0v4a1 1 0 0 1-2 0v-4Zm2 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd"></path></svg>
+        </div>
+        
+        for the `header` request parameter `price`, the `type` of property `allOf[subschema #1]` was changed from `boolean` to `any`
+        </li>
+        
+        <li class="change">
+        
+        <div class="breaking tooltip" data-text="Breaking Change">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" class="breaking-icon" role="img" aria-label="Important With Circle Icon"><path fill="currentColor" fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14ZM7 4.5a1 1 0 0 1 2 0v4a1 1 0 0 1-2 0v-4Zm2 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd"></path></svg>
+        </div>
+        
+        for the `header` request parameter `price`, the `type` of property `allOf[subschema #2]` was narrowed from `number, null` to `integer`
+        </li>
+        
+    </ul>
+    
+    </div>
+    
+    <div class="endpoint">
+        <div class="endpoint-header">
             <span class="path">POST /store/order</span>
             <div class="change-type">Updated</div>
         </div>

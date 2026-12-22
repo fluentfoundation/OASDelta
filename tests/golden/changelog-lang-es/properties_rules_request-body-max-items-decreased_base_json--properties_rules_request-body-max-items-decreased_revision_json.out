@@ -1,6 +1,31 @@
-1 cambios: 1 error, 0 warning, 0 info
+6 cambios: 1 error, 5 warning, 0 info
 error	[request-body-max-items-decreased] en ./properties/rules/request-body-max-items-decreased_revision.json
 	en API POST /store/order
 		el número máximo de elementos del cuerpo de solicitud fue disminuido a `5`
+
+warning	[request-parameter-property-became-not-nullable] en ./properties/rules/request-body-max-items-decreased_revision.json
+	en API GET /search
+		la propiedad `allOf[subschema #2]` del parámetro de solicitud `header` `price` se volvió no nulable
+		Esto comparó las ramas de `allOf` una por una, así que otra rama ya puede describir lo que cambió aquí, dejando igual el esquema fusionado.
+
+warning	[request-parameter-property-enum-value-removed] en ./properties/rules/request-body-max-items-decreased_base.json
+	en API GET /search
+		removido el valor enum `false` de la propiedad `allOf[subschema #1]` del parámetro `header` de solicitud `price`
+		Esto comparó las ramas de `allOf` una por una, así que otra rama ya puede describir lo que cambió aquí, dejando igual el esquema fusionado.
+
+warning	[request-parameter-property-enum-value-removed] en ./properties/rules/request-body-max-items-decreased_base.json
+	en API GET /search
+		removido el valor enum `true` de la propiedad `allOf[subschema #1]` del parámetro `header` de solicitud `price`
+		Esto comparó las ramas de `allOf` una por una, así que otra rama ya puede describir lo que cambió aquí, dejando igual el esquema fusionado.
+
+warning	[request-parameter-property-type-changed] en ./properties/rules/request-body-max-items-decreased_base.json
+	en API GET /search
+		para el parámetro `header` de solicitud `price`, el `type` de la propiedad `allOf[subschema #1]` fue cambiado de `boolean` a `any`
+		Esto es una advertencia ya que los objetos de parámetro pueden ser enviados de diferentes maneras, algunas de las cuales permiten cambiar este tipo, otras no. Esto comparó las ramas de `allOf` una por una, así que otra rama ya puede describir lo que cambió aquí, dejando igual el esquema fusionado.
+
+warning	[request-parameter-property-type-specialized] en ./properties/rules/request-body-max-items-decreased_revision.json
+	en API GET /search
+		para el parámetro `header` de solicitud `price`, el `type` de la propiedad `allOf[subschema #2]` fue reducido de `number, null` a `integer`
+		Esto comparó las ramas de `allOf` una por una, así que otra rama ya puede describir lo que cambió aquí, dejando igual el esquema fusionado.
 
 

@@ -1,2 +1,12 @@
-No changes to report, but the specs are different.
-Run 'oasdiff diff' to see structural differences.
+2 изменений: 0 error, 1 warning, 1 info
+warning	[request-body-unevaluated-properties-narrowed] в ./checker/unevaluated_bool_revision.yaml
+	в API POST /test
+		сужено 'unevaluatedProperties' тела запроса с `true` до `false`
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+info	[response-body-unevaluated-properties-narrowed] в ./checker/unevaluated_bool_revision.yaml
+	в API POST /test
+		сужено 'unevaluatedProperties' тела ответа с `true` до `false` для статуса `200`
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+

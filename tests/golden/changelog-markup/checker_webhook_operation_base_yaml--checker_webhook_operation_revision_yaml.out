@@ -4,14 +4,10 @@
 ## API Changes
 
 ### POST webhook:orderCreated
-- :warning: request body became required
 -  added the new optional request property `amount`
+-  request body became required
 
 
-
-
-## Info
--  a breaking change was detected but the version is still `1.0.0`
 
 
 

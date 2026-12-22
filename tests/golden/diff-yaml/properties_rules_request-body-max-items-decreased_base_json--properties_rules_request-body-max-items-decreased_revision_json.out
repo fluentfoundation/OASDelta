@@ -13,13 +13,41 @@ paths:
                                     price:
                                         schema:
                                             allOf:
-                                                added:
-                                                    - index: 0
-                                                    - index: 1
                                                 deleted:
-                                                    - index: 0
-                                                    - index: 1
                                                     - index: 2
+                                                modified:
+                                                    - base:
+                                                        index: 1
+                                                      revision:
+                                                        index: 1
+                                                      diff:
+                                                        type:
+                                                            added:
+                                                                - integer
+                                                            deleted:
+                                                                - "null"
+                                                                - number
+                                                        max:
+                                                            from: 149
+                                                            to: null
+                                                    - base:
+                                                        index: 0
+                                                      revision:
+                                                        index: 0
+                                                      diff:
+                                                        allOf:
+                                                            added:
+                                                                - index: 0
+                                                                - index: 1
+                                                                - index: 2
+                                                        type:
+                                                            deleted:
+                                                                - boolean
+                                                        enum:
+                                                            enumDeleted: true
+                                                            deleted:
+                                                                - true
+                                                                - false
         /store/order:
             operations:
                 modified:
@@ -42,13 +70,41 @@ endpoints:
                         price:
                             schema:
                                 allOf:
-                                    added:
-                                        - index: 0
-                                        - index: 1
                                     deleted:
-                                        - index: 0
-                                        - index: 1
                                         - index: 2
+                                    modified:
+                                        - base:
+                                            index: 1
+                                          revision:
+                                            index: 1
+                                          diff:
+                                            type:
+                                                added:
+                                                    - integer
+                                                deleted:
+                                                    - "null"
+                                                    - number
+                                            max:
+                                                from: 149
+                                                to: null
+                                        - base:
+                                            index: 0
+                                          revision:
+                                            index: 0
+                                          diff:
+                                            allOf:
+                                                added:
+                                                    - index: 0
+                                                    - index: 1
+                                                    - index: 2
+                                            type:
+                                                deleted:
+                                                    - boolean
+                                            enum:
+                                                enumDeleted: true
+                                                deleted:
+                                                    - true
+                                                    - false
         ?   method: POST
             path: /store/order
         :   requestBody:

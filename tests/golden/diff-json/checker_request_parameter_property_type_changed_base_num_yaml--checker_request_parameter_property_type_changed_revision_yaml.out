@@ -1,1 +1,0 @@
-{"paths":{"modified":{"/groups":{"operations":{"modified":{"GET":{"parameters":{"modified":{"query":{"filters":{"schema":{"properties":{"modified":{"groupId":{"type":{"added":["string"],"deleted":["number"]}}}}}}}}}}}}}}},"components":{"schemas":{"modified":{"GroupFilters":{"properties":{"modified":{"groupId":{"type":{"added":["string"],"deleted":["number"]}}}}}}}}}

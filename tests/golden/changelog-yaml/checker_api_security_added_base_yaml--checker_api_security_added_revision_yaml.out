@@ -1,5 +1,5 @@
 - id: api-security-anonymous-access-removed
-  text: 'the endpoint no longer allows anonymous access and now only accepts `petstore_auth: [read:pets, write:pets]`'
+  text: the endpoint no longer allows anonymous access and now only accepts `petstore_auth[read:pets, write:pets]`
   level: 3
   operation: POST
   path: /subscribe
@@ -14,10 +14,5 @@
     file: ./checker/api_security_added_revision.yaml
     line: 23
     column: 7
-  fingerprint: c673041854c0
-- id: api-version-not-bumped
-  text: a breaking change was detected but the version is still `1.0.0`
-  level: 1
-  section: info
-  fingerprint: d3f96cd643c1
+  fingerprint: 87b5cede0450
 

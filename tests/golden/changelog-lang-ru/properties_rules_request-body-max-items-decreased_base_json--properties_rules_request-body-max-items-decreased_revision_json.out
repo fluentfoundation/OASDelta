@@ -1,6 +1,31 @@
-1 изменений: 1 error, 0 warning, 0 info
+6 изменений: 1 error, 5 warning, 0 info
 error	[request-body-max-items-decreased] в ./properties/rules/request-body-max-items-decreased_revision.json
 	в API POST /store/order
 		значение maxItems у тела запроса уменьшено до `5`
+
+warning	[request-parameter-property-became-not-nullable] в ./properties/rules/request-body-max-items-decreased_revision.json
+	в API GET /search
+		свойство `allOf[subschema #2]` параметра запроса `header` `price` стало необнуляемым
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+warning	[request-parameter-property-enum-value-removed] в ./properties/rules/request-body-max-items-decreased_base.json
+	в API GET /search
+		удалено значение enum `false` из свойства `allOf[subschema #1]` `header` параметра запроса `price`
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+warning	[request-parameter-property-enum-value-removed] в ./properties/rules/request-body-max-items-decreased_base.json
+	в API GET /search
+		удалено значение enum `true` из свойства `allOf[subschema #1]` `header` параметра запроса `price`
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+warning	[request-parameter-property-type-changed] в ./properties/rules/request-body-max-items-decreased_base.json
+	в API GET /search
+		в параметре запроса `header` `price` `type` свойства `allOf[subschema #1]` изменён с `boolean` на `any`
+		Это предупреждение, поскольку объекты параметров могут передаваться разными способами, некоторые из которых допускают изменение этого типа, а другие — нет. Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
+
+warning	[request-parameter-property-type-specialized] в ./properties/rules/request-body-max-items-decreased_revision.json
+	в API GET /search
+		в параметре запроса `header` `price` `type` свойства `allOf[subschema #2]` сужен с `number, null` на `integer`
+		Ветви `allOf` сравнивались по отдельности, поэтому другая ветвь может уже описывать то, что здесь изменилось, и объединённая схема останется той же.
 
 

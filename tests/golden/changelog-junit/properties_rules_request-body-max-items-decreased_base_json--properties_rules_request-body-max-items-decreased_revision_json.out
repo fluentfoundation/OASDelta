@@ -1,8 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite package="com.oasdiff" time="0" tests="1" errors="0" failures="1" name="OASDiff">
+  <testsuite package="com.oasdiff" time="0" tests="6" errors="0" failures="6" name="OASDiff">
     <testcase name="request-body-max-items-decreased" classname="OASDiff" time="0">
       <failure message="Breaking change detected">the request's body maxItems was decreased to `5`</failure>
+    </testcase>
+    <testcase name="request-parameter-property-became-not-nullable" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">the `allOf[subschema #2]` property of the `header` request parameter `price` became not nullable</failure>
+    </testcase>
+    <testcase name="request-parameter-property-enum-value-removed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">removed the enum value `false` from the property `allOf[subschema #1]` of the `header` request parameter `price`</failure>
+    </testcase>
+    <testcase name="request-parameter-property-enum-value-removed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">removed the enum value `true` from the property `allOf[subschema #1]` of the `header` request parameter `price`</failure>
+    </testcase>
+    <testcase name="request-parameter-property-type-changed" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">for the `header` request parameter `price`, the `type` of property `allOf[subschema #1]` was changed from `boolean` to `any`</failure>
+    </testcase>
+    <testcase name="request-parameter-property-type-specialized" classname="OASDiff" time="0">
+      <failure message="Breaking change detected">for the `header` request parameter `price`, the `type` of property `allOf[subschema #2]` was narrowed from `number, null` to `integer`</failure>
     </testcase>
   </testsuite>
 </testsuites>

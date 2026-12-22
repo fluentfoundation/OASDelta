@@ -98,7 +98,7 @@
 <li>Description changed from 'Tufin1' to 'Tufin'</li>
 <li>Headers changed
 <ul>
-<li>Modified header: x-ratelimit-limit
+<li>Modified header: X-RateLimit-Limit
 <ul>
 <li>Extensions changed
 <ul>

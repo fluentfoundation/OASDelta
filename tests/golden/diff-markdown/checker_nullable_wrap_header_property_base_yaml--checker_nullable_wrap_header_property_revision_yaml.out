@@ -7,7 +7,7 @@
 ### Modified Endpoints: 1
 -------------------------
 GET /test
-- Modified header param: x-meta
+- Modified header param: X-Meta
   - Schema changed
     - Properties changed
       - Modified property: owner
@@ -23,7 +23,7 @@ GET /test
           - Schemas added: subschema #1, subschema #2
         - Type changed from 'string' to ''
         - Deleted enum values: [active retired]
-- Modified header param: x-owner
+- Modified header param: X-Owner
   - Schema changed
     - Property 'OneOf' changed
       - Schemas added: subschema #1, subschema #2
@@ -32,7 +32,7 @@ GET /test
       - Deleted required property: id
     - Properties changed
       - Deleted property: id
-- Modified header param: x-status
+- Modified header param: X-Status
   - Schema changed
     - Property 'OneOf' changed
       - Schemas added: subschema #1, subschema #2

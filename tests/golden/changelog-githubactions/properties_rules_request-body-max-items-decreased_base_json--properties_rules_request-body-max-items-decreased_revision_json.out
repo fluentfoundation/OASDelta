@@ -1,2 +1,7 @@
-::error title=request-body-max-items-decreased,file=./properties/rules/request-body-max-items-decreased_revision.json::in API POST /store/order the request's body maxItems was decreased to `5`
+::error title=request-body-max-items-decreased,file=./properties/rules/request-body-max-items-decreased_revision.json,line=1089,col=17::in API POST /store/order the request's body maxItems was decreased to `5`
+::warning title=request-parameter-property-became-not-nullable,file=./properties/rules/request-body-max-items-decreased_revision.json,line=656,col=19::in API GET /search the `allOf[subschema #2]` property of the `header` request parameter `price` became not nullable
+::warning title=request-parameter-property-enum-value-removed,file=./properties/rules/request-body-max-items-decreased_base.json::in API GET /search removed the enum value `false` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+::warning title=request-parameter-property-enum-value-removed,file=./properties/rules/request-body-max-items-decreased_base.json::in API GET /search removed the enum value `true` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+::warning title=request-parameter-property-type-changed,file=./properties/rules/request-body-max-items-decreased_base.json::in API GET /search for the `header` request parameter `price`, the `type` of property `allOf[subschema #1]` was changed from `boolean` to `any`
+::warning title=request-parameter-property-type-specialized,file=./properties/rules/request-body-max-items-decreased_revision.json,line=656,col=19::in API GET /search for the `header` request parameter `price`, the `type` of property `allOf[subschema #2]` was narrowed from `number, null` to `integer`
 

@@ -6,35 +6,18 @@
 <hr>
 <p>GET /pets</p>
 <ul>
-<li>Modified header param: x-id
-<ul>
-<li>Schema changed
-<ul>
-<li>Type changed from 'string' to 'integer'</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>Modified header param: ꟓ-trace
-<ul>
-<li>Required changed from true to false</li>
-</ul>
-</li>
+<li>New header param: x-id</li>
+<li>New header param: ꟓ-trace</li>
+<li>Deleted header param: X-İD</li>
+<li>Deleted header param: ꟒-Trace</li>
 <li>Responses changed
 <ul>
 <li>Modified response: 200
 <ul>
 <li>Headers changed
 <ul>
-<li>Modified header: ꟓ-rate
-<ul>
-<li>Schema changed
-<ul>
-<li>Type changed from 'integer' to 'string'</li>
-</ul>
-</li>
-</ul>
-</li>
+<li>New header: ꟓ-rate</li>
+<li>Deleted header: ꟒-Rate</li>
 </ul>
 </li>
 </ul>

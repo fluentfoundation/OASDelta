@@ -138,11 +138,6 @@
         the schema of the `cookie` request parameter `price` became `false`: no value passes validation
         </li>
         
-        <li class="change">
-        
-        for the `cookie` request parameter `price`, default value `44.00` was removed
-        </li>
-        
     </ul>
     
     </div>

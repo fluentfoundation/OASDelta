@@ -3,6 +3,14 @@
 
 ## API Changes
 
+### GET /search
+- :warning: the `allOf[subschema #2]` property of the `header` request parameter `price` became not nullable
+- :warning: removed the enum value `false` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+- :warning: removed the enum value `true` from the property `allOf[subschema #1]` of the `header` request parameter `price`
+- :warning: for the `header` request parameter `price`, the `type` of property `allOf[subschema #1]` was changed from `boolean` to `any`
+- :warning: for the `header` request parameter `price`, the `type` of property `allOf[subschema #2]` was narrowed from `number, null` to `integer`
+
+
 ### POST /store/order
 - :warning: the request's body maxItems was decreased to `5`
 

@@ -1,28 +1,29 @@
 - id: webhook-removed
   text: webhook `orderDeleted` removed
   level: 3
-  section: components
+  operation: POST
+  operationId: orderDeletedHandler
+  path: webhook:orderDeleted
+  section: paths
   baseSource:
     file: ./checker/webhook_base.yaml
-    line: 27
-    column: 3
+    line: 28
+    column: 5
     endLine: 40
     endColumn: 26
-  fingerprint: a02b4eba1d2e
-- id: api-version-not-bumped
-  text: a breaking change was detected but the version is still `1.0.0`
-  level: 1
-  section: info
-  fingerprint: d3f96cd643c1
+  fingerprint: 0471a3098280
 - id: webhook-added
   text: webhook `orderUpdated` added
   level: 1
-  section: components
+  operation: POST
+  operationId: orderUpdatedHandler
+  path: webhook:orderUpdated
+  section: paths
   revisionSource:
     file: ./checker/webhook_revision.yaml
-    line: 27
-    column: 3
+    line: 28
+    column: 5
     endLine: 40
     endColumn: 26
-  fingerprint: 0c7267aa2c00
+  fingerprint: 6ce194fa0d94
 

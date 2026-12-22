@@ -9,17 +9,17 @@ paths:
                                 "200":
                                     headers:
                                         modified:
-                                            x-inline:
+                                            X-Inline:
                                                 schema:
                                                     maxLength:
                                                         from: null
                                                         to: 10
-                                            x-referenced:
+                                            X-Referenced:
                                                 schema:
                                                     pattern:
                                                         from: ""
                                                         to: ^[a-z]+$
-                                            x-shared:
+                                            X-Shared:
                                                 schema:
                                                     minLength:
                                                         from: 0
@@ -33,17 +33,17 @@ endpoints:
                     "200":
                         headers:
                             modified:
-                                x-inline:
+                                X-Inline:
                                     schema:
                                         maxLength:
                                             from: null
                                             to: 10
-                                x-referenced:
+                                X-Referenced:
                                     schema:
                                         pattern:
                                             from: ""
                                             to: ^[a-z]+$
-                                x-shared:
+                                X-Shared:
                                     schema:
                                         minLength:
                                             from: 0

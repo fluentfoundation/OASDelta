@@ -16,8 +16,8 @@ GET /api/{domain}/{project}/badges/security-score
   - Deleted extension: x-extension-test
 - Tags changed from 'security' to ''
 - OperationID changed from 'GetSecurityScores' to ''
+- Deleted header param: X-Auth-Name
 - Deleted header param: user
-- Deleted header param: x-auth-name
 - Deleted cookie param: test
 - Modified path param: domain
   - Schema changed

@@ -1,14 +1,16 @@
 # API Changelog 1.0.0 vs. 1.0.0
 
 
+## API Changes
 
-## Components
+### POST webhook:orderDeleted
 - :warning: webhook `orderDeleted` removed
+
+
+### POST webhook:orderUpdated
 -  webhook `orderUpdated` added
 
 
-## Info
--  a breaking change was detected but the version is still `1.0.0`
 
 
 

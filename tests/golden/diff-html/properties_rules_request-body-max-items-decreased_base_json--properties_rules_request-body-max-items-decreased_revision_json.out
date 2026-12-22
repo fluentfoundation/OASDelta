@@ -12,8 +12,24 @@
 <ul>
 <li>Property 'AllOf' changed
 <ul>
-<li>Schemas added: subschema #1, subschema #2</li>
-<li>Schemas deleted: subschema #1, subschema #2, subschema #3</li>
+<li>Schemas deleted: subschema #3</li>
+<li>Modified schema: subschema #2
+<ul>
+<li>Type changed from 'null, number' to 'integer'</li>
+<li>Max changed from 149 to null</li>
+</ul>
+</li>
+<li>Modified schema: subschema #1
+<ul>
+<li>Property 'AllOf' changed
+<ul>
+<li>Schemas added: subschema #1, subschema #2, subschema #3</li>
+</ul>
+</li>
+<li>Type changed from 'boolean' to ''</li>
+<li>Deleted enum values: [true false]</li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>

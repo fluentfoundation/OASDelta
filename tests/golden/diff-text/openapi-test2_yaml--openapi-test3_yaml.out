@@ -14,7 +14,7 @@ GET /api/{domain}/{project}/badges/security-score
 - Extensions changed
   - New extension: x-beta
 - OperationID changed from '' to 'GetSecurityScore'
-- New header param: x-auth-name
+- New header param: X-Auth-Name
 - Deleted query param: filter
 - Modified path param: domain
   - Schema changed
